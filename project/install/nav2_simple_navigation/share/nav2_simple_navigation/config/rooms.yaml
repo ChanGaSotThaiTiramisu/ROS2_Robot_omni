@@ -1,0 +1,155 @@
+rooms:
+# Cạnh trai
+  home:
+    frame_id: map
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    yaw: 0
+  room1:
+    frame_id: map
+    x: -7.0
+    y: 5.0
+    z: 0.0
+    yaw: 0.0
+  room2:
+    frame_id: map
+    x: -5.0
+    y: 7.0
+    z: 0.0
+    yaw: 0.0
+  room3:
+    frame_id: map
+    x: -1.0
+    y: 11.0
+    z: 0.0
+    yaw: 0.0
+  room4:
+    frame_id: map
+    x: 3.31
+    y: 10.65
+    z: 0.0
+    yaw: 0.0
+  room5:
+    frame_id: map
+    x: 15.0
+    y: 9.0
+    z: 0.0
+    yaw: 0.0
+  room5_1:
+    frame_id: map
+    x: 8.36
+    y: 7.24
+    z: 0.0
+    yaw: 0.0
+  room6:
+    frame_id: map
+    x: 30.0
+    y: 9.0
+    z: 0.0
+    yaw: 0.0
+  room6_1:
+    frame_id: map
+    x: 22.45
+    y: 7.04
+    z: 0.0
+    yaw: 0.0
+#phong duoi cung ben trai / o giua
+  room7:
+    frame_id: map
+    x: 38.3
+    y: 4.0
+    z: 0.0
+    yaw: 0.0
+# Canh phai
+  room8:
+    frame_id: map
+    x: 36.6
+    y: -10.0
+    z: 0.0
+    yaw: -3.14
+  room9:
+    frame_id: map
+    x: 29.65
+    y: -9.15
+    z: 0.0
+    yaw: -3.14
+  room9_1:
+    frame_id: map
+    x: 22.38
+    y: -7.23
+    z: 0.0
+    yaw: -3.14
+  romm10:
+    frame_id: map
+    x: 14.7
+    y: -9.7
+    z: 0.0
+    yaw: -3.14
+  room10_1:
+    frame_id: map
+    x: 8.14
+    y: -7.38
+    z: 0.0
+    yaw: -3.14
+  room11:
+    frame_id: map
+    x: 3.1
+    y: -10.63
+    z: 0.0
+    yaw: -3.14
+  room12:
+    frame_id: map
+    x: -0.7
+    y: -10.5
+    z: 0.0
+    yaw: -3.14
+  room13:
+    frame_id: map
+    x: -4.3
+    y: -7.23
+    z: 0.0
+    yaw: -3.14
+  room14:
+    frame_id: map
+    x: -6.6
+    y: -5.15
+    z: 0.0
+    yaw: -3.14
+# giua
+  room15:
+    frame_id: map
+    x: 11.0
+    y: -1.3
+    z: 0.0
+    yaw: -1.57
+  room16:
+    frame_id: map
+    x: 10.88
+    y: 1.02
+    z: 0.0
+    yaw: -1.57
+  room17:
+    frame_id: map
+    x: 20.7
+    y: -2.55
+    z: 0.0
+    yaw: -1.57
+  room18:
+    frame_id: map
+    x: 20.26
+    y: 1.77
+    z: 0.0
+    yaw: -1.57
+  room19:
+    frame_id: map
+    x: 28.28
+    y: -1.77
+    z: 0.0
+    yaw: -1.57
+  room20:
+    frame_id: map
+    x: 28.0
+    y: 1.55
+    z: 0.0
+    yaw: -1.57

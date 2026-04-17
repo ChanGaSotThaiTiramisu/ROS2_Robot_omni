@@ -1,0 +1,2 @@
+Invoking command in '/home/linh/project_huy/project/build/robot_omni': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/linh/project_huy/project/build/robot_omni -- -j8 -l8
+Invoked command in '/home/linh/project_huy/project/build/robot_omni' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/linh/project_huy/project/build/robot_omni -- -j8 -l8

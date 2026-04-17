@@ -1,0 +1,30 @@
+[2.824s] Invoking command in '/home/linh/project_huy/project/src/nav2_simple_navigation': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/linh/project_huy/project/build/nav2_simple_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_navigation build --build-base /home/linh/project_huy/project/build/nav2_simple_navigation/build install --record /home/linh/project_huy/project/build/nav2_simple_navigation/install.log --single-version-externally-managed install_data
+[3.563s] running egg_info
+[3.618s] writing ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/PKG-INFO
+[3.620s] writing dependency_links to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/dependency_links.txt
+[3.620s] writing entry points to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/entry_points.txt
+[3.621s] writing requirements to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/requires.txt
+[3.621s] writing top-level names to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/top_level.txt
+[3.737s] reading manifest file '../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/SOURCES.txt'
+[3.740s] writing manifest file '../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/SOURCES.txt'
+[3.741s] running build
+[3.741s] running build_py
+[3.743s] running install
+[3.756s] running install_lib
+[3.816s] running install_data
+[3.816s] copying config/nav2_params.yaml -> /home/linh/project_huy/project/install/nav2_simple_navigation/share/nav2_simple_navigation/config
+[3.817s] copying rviz/nav2_navigation.rviz -> /home/linh/project_huy/project/install/nav2_simple_navigation/share/nav2_simple_navigation/rviz
+[3.818s] running install_egg_info
+[3.875s] removing '/home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation-0.0.0-py3.12.egg-info' (and everything under it)
+[3.877s] Copying ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation-0.0.0-py3.12.egg-info
+[3.878s] running install_scripts
+[4.241s] Installing bt_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.242s] Installing circle_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.243s] Installing go_to_room script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.244s] Installing go_to_rooms script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.244s] Installing pose_debugger script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.245s] Installing rviz_route_manager script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.245s] Installing square_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.246s] Installing yaw_debugger script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation
+[4.246s] writing list of installed files to '/home/linh/project_huy/project/build/nav2_simple_navigation/install.log'
+[4.351s] Invoked command in '/home/linh/project_huy/project/src/nav2_simple_navigation' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/linh/project_huy/project/build/nav2_simple_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav2_simple_navigation build --build-base /home/linh/project_huy/project/build/nav2_simple_navigation/build install --record /home/linh/project_huy/project/build/nav2_simple_navigation/install.log --single-version-externally-managed install_data

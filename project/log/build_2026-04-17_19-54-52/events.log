@@ -1,0 +1,162 @@
+[0.000000] (-) TimerEvent: {}
+[0.000461] (-) JobUnselected: {'identifier': 'robot_omni'}
+[0.000622] (nav2_simple_navigation) JobQueued: {'identifier': 'nav2_simple_navigation', 'dependencies': OrderedDict()}
+[0.003519] (nav2_simple_navigation) JobStarted: {'identifier': 'nav2_simple_navigation'}
+[0.098090] (-) TimerEvent: {}
+[0.200093] (-) TimerEvent: {}
+[0.301077] (-) TimerEvent: {}
+[0.402508] (-) TimerEvent: {}
+[0.506240] (-) TimerEvent: {}
+[0.609211] (-) TimerEvent: {}
+[0.710590] (-) TimerEvent: {}
+[0.813924] (-) TimerEvent: {}
+[0.919298] (-) TimerEvent: {}
+[1.019905] (-) TimerEvent: {}
+[1.125232] (-) TimerEvent: {}
+[1.227357] (-) TimerEvent: {}
+[1.327902] (-) TimerEvent: {}
+[1.430183] (-) TimerEvent: {}
+[1.533302] (-) TimerEvent: {}
+[1.637124] (-) TimerEvent: {}
+[1.737895] (-) TimerEvent: {}
+[1.840412] (-) TimerEvent: {}
+[1.943279] (-) TimerEvent: {}
+[2.045207] (-) TimerEvent: {}
+[2.146438] (-) TimerEvent: {}
+[2.248885] (-) TimerEvent: {}
+[2.349682] (-) TimerEvent: {}
+[2.451108] (-) TimerEvent: {}
+[2.553869] (-) TimerEvent: {}
+[2.656758] (-) TimerEvent: {}
+[2.761188] (-) TimerEvent: {}
+[2.864217] (-) TimerEvent: {}
+[2.966346] (-) TimerEvent: {}
+[3.067060] (-) TimerEvent: {}
+[3.168398] (-) TimerEvent: {}
+[3.271865] (-) TimerEvent: {}
+[3.374404] (-) TimerEvent: {}
+[3.478076] (-) TimerEvent: {}
+[3.580212] (-) TimerEvent: {}
+[3.685870] (-) TimerEvent: {}
+[3.791006] (-) TimerEvent: {}
+[3.891603] (-) TimerEvent: {}
+[3.993697] (-) TimerEvent: {}
+[4.094412] (-) TimerEvent: {}
+[4.196496] (-) TimerEvent: {}
+[4.297098] (-) TimerEvent: {}
+[4.398715] (-) TimerEvent: {}
+[4.500010] (-) TimerEvent: {}
+[4.605278] (-) TimerEvent: {}
+[4.706052] (-) TimerEvent: {}
+[4.807907] (-) TimerEvent: {}
+[4.909698] (-) TimerEvent: {}
+[5.014313] (-) TimerEvent: {}
+[5.115752] (-) TimerEvent: {}
+[5.216759] (-) TimerEvent: {}
+[5.320558] (-) TimerEvent: {}
+[5.422501] (-) TimerEvent: {}
+[5.525013] (-) TimerEvent: {}
+[5.630106] (-) TimerEvent: {}
+[5.731786] (-) TimerEvent: {}
+[5.832929] (-) TimerEvent: {}
+[5.933820] (-) TimerEvent: {}
+[6.036775] (-) TimerEvent: {}
+[6.139086] (-) TimerEvent: {}
+[6.245449] (-) TimerEvent: {}
+[6.347347] (-) TimerEvent: {}
+[6.447984] (-) TimerEvent: {}
+[6.554211] (-) TimerEvent: {}
+[6.655345] (-) TimerEvent: {}
+[6.755899] (-) TimerEvent: {}
+[6.861376] (-) TimerEvent: {}
+[6.965348] (-) TimerEvent: {}
+[7.066142] (-) TimerEvent: {}
+[7.170644] (-) TimerEvent: {}
+[7.273231] (-) TimerEvent: {}
+[7.375910] (-) TimerEvent: {}
+[7.477380] (-) TimerEvent: {}
+[7.580182] (-) TimerEvent: {}
+[7.680920] (-) TimerEvent: {}
+[7.783856] (-) TimerEvent: {}
+[7.803305] (nav2_simple_navigation) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/nav2_simple_navigation', 'build', '--build-base', '/home/linh/project_huy/project/build/nav2_simple_navigation/build', 'install', '--record', '/home/linh/project_huy/project/build/nav2_simple_navigation/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/linh/project_huy/project/src/nav2_simple_navigation', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share:/home/linh/project_nhan/project/src/robot_omni/models:/home/linh/project_huy/project/src/robot_omni/models', 'USER': 'linh', 'FONTCONFIG_PATH': '/etc/fonts', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'GIO_MODULE_DIR': '/home/linh/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/226/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/linh', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'OLDPWD': '/home/linh/project_huy', 'TERM_PROGRAM_VERSION': '1.109.5', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/226/usr/lib/x86_64-linux-gnu/gtk-3.0', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/linh/snap/code/common/.cache/immodules/immodules.cache', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/226/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/226/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '2680', 'BUNDLED_DEBUGPY_PATH': '/home/linh/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'linh', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'linh', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'HISTCONTROL': 'ignorespace', 'PATH': '/home/linh/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/linh/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/linh/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/linh-Inspiron-5485:@/tmp/.ICE-unix/2631,unix/linh-Inspiron-5485:/tmp/.ICE-unix/2631', 'GTK_EXE_PREFIX': '/snap/code/226/usr', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/18e2ea30_b698_43b1_ac14_5114667e2f19', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/226/usr/lib/locale', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/linh/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-ee32d7b98fa20046.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/linh/.config/Code/User/workspaceStorage/af7184bbf9da086e605f937573185d70/ms-python.python/pythonrc.py', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/linh/snap/code/226/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.54W7N3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-7cb1872676.sock', 'GNOME_TERMINAL_SERVICE': ':1.124', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/linh/snap/code/226/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/linh/project_huy/project/build/nav2_simple_navigation', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/home/linh/snap/code/226/.local/share:/home/linh/snap/code/226:/snap/code/226/usr/share:/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/linh/project_huy/project/build/nav2_simple_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[7.884142] (-) TimerEvent: {}
+[7.986295] (-) TimerEvent: {}
+[8.088514] (-) TimerEvent: {}
+[8.198314] (-) TimerEvent: {}
+[8.299573] (-) TimerEvent: {}
+[8.400309] (-) TimerEvent: {}
+[8.505309] (-) TimerEvent: {}
+[8.606397] (-) TimerEvent: {}
+[8.711241] (-) TimerEvent: {}
+[8.812081] (-) TimerEvent: {}
+[8.919394] (-) TimerEvent: {}
+[9.021188] (-) TimerEvent: {}
+[9.123276] (-) TimerEvent: {}
+[9.227086] (-) TimerEvent: {}
+[9.329073] (-) TimerEvent: {}
+[9.430190] (-) TimerEvent: {}
+[9.534111] (-) TimerEvent: {}
+[9.635201] (-) TimerEvent: {}
+[9.736464] (-) TimerEvent: {}
+[9.839913] (-) TimerEvent: {}
+[9.944382] (-) TimerEvent: {}
+[10.045092] (-) TimerEvent: {}
+[10.146553] (-) TimerEvent: {}
+[10.250896] (-) TimerEvent: {}
+[10.253452] (nav2_simple_navigation) StdoutLine: {'line': b'running egg_info\n'}
+[10.362193] (-) TimerEvent: {}
+[10.462877] (-) TimerEvent: {}
+[10.529755] (nav2_simple_navigation) StdoutLine: {'line': b'writing ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/PKG-INFO\n'}
+[10.532395] (nav2_simple_navigation) StdoutLine: {'line': b'writing dependency_links to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/dependency_links.txt\n'}
+[10.538313] (nav2_simple_navigation) StdoutLine: {'line': b'writing entry points to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/entry_points.txt\n'}
+[10.540794] (nav2_simple_navigation) StdoutLine: {'line': b'writing requirements to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/requires.txt\n'}
+[10.544879] (nav2_simple_navigation) StdoutLine: {'line': b'writing top-level names to ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/top_level.txt\n'}
+[10.565333] (-) TimerEvent: {}
+[10.668168] (-) TimerEvent: {}
+[10.768755] (-) TimerEvent: {}
+[10.862362] (nav2_simple_navigation) StdoutLine: {'line': b"reading manifest file '../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/SOURCES.txt'\n"}
+[10.872215] (nav2_simple_navigation) StdoutLine: {'line': b"writing manifest file '../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info/SOURCES.txt'\n"}
+[10.872740] (-) TimerEvent: {}
+[10.873123] (nav2_simple_navigation) StdoutLine: {'line': b'running build\n'}
+[10.873590] (nav2_simple_navigation) StdoutLine: {'line': b'running build_py\n'}
+[10.882329] (nav2_simple_navigation) StdoutLine: {'line': b'copying nav2_simple_navigation/go_to_rooms_costfunction.py -> /home/linh/project_huy/project/build/nav2_simple_navigation/build/lib/nav2_simple_navigation\n'}
+[10.893404] (nav2_simple_navigation) StdoutLine: {'line': b'running install\n'}
+[10.953327] (nav2_simple_navigation) StdoutLine: {'line': b'running install_lib\n'}
+[10.973205] (-) TimerEvent: {}
+[11.077483] (-) TimerEvent: {}
+[11.166043] (nav2_simple_navigation) StdoutLine: {'line': b'copying /home/linh/project_huy/project/build/nav2_simple_navigation/build/lib/nav2_simple_navigation/go_to_rooms_costfunction.py -> /home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation\n'}
+[11.172763] (nav2_simple_navigation) StdoutLine: {'line': b'byte-compiling /home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation/go_to_rooms_costfunction.py to go_to_rooms_costfunction.cpython-312.pyc\n'}
+[11.177998] (-) TimerEvent: {}
+[11.188701] (nav2_simple_navigation) StdoutLine: {'line': b'running install_data\n'}
+[11.192138] (nav2_simple_navigation) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.278273] (-) TimerEvent: {}
+[11.358721] (nav2_simple_navigation) StdoutLine: {'line': b"removing '/home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[11.363878] (nav2_simple_navigation) StdoutLine: {'line': b'Copying ../../build/nav2_simple_navigation/nav2_simple_navigation.egg-info to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/python3.12/site-packages/nav2_simple_navigation-0.0.0-py3.12.egg-info\n'}
+[11.370558] (nav2_simple_navigation) StdoutLine: {'line': b'running install_scripts\n'}
+[11.380825] (-) TimerEvent: {}
+[11.481753] (-) TimerEvent: {}
+[11.583182] (-) TimerEvent: {}
+[11.683881] (-) TimerEvent: {}
+[11.787648] (-) TimerEvent: {}
+[11.888669] (-) TimerEvent: {}
+[11.994112] (-) TimerEvent: {}
+[12.096497] (-) TimerEvent: {}
+[12.198685] (-) TimerEvent: {}
+[12.299567] (-) TimerEvent: {}
+[12.400852] (-) TimerEvent: {}
+[12.427850] (nav2_simple_navigation) StdoutLine: {'line': b'Installing bt_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.431536] (nav2_simple_navigation) StdoutLine: {'line': b'Installing circle_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.434422] (nav2_simple_navigation) StdoutLine: {'line': b'Installing go_to_room script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.435895] (nav2_simple_navigation) StdoutLine: {'line': b'Installing go_to_rooms script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.437629] (nav2_simple_navigation) StdoutLine: {'line': b'Installing pose_debugger script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.446102] (nav2_simple_navigation) StdoutLine: {'line': b'Installing rviz_route_manager script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.446698] (nav2_simple_navigation) StdoutLine: {'line': b'Installing square_nav script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.447521] (nav2_simple_navigation) StdoutLine: {'line': b'Installing yaw_debugger script to /home/linh/project_huy/project/install/nav2_simple_navigation/lib/nav2_simple_navigation\n'}
+[12.449125] (nav2_simple_navigation) StdoutLine: {'line': b"writing list of installed files to '/home/linh/project_huy/project/build/nav2_simple_navigation/install.log'\n"}
+[12.501112] (-) TimerEvent: {}
+[12.605304] (-) TimerEvent: {}
+[12.665732] (nav2_simple_navigation) CommandEnded: {'returncode': 0}
+[12.708152] (-) TimerEvent: {}
+[12.833248] (-) TimerEvent: {}
+[12.851160] (nav2_simple_navigation) JobEnded: {'identifier': 'nav2_simple_navigation', 'rc': 0}
+[12.858644] (-) EventReactorShutdown: {}
